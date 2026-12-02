@@ -3,6 +3,28 @@
   "plugins": [
     {
       "trust": "official",
+      "id": "reims.agent",
+      "kind": "tool",
+      "version": "0.1.0",
+      "tags": [
+        "mcp",
+        "agent",
+        "computer-use",
+        "ssh",
+        "automation",
+        "MCP"
+      ],
+      "sha256": "0c662804508b1b6b06e10f80f395b28814cc4e280907f833c5e629d3293dac79",
+      "channel": "stable",
+      "repo": "reims-go/reims-agent",
+      "asset": "reims.agent-0.1.0.zip",
+      "changelog": {
+        "zh-CN": "首个正式版本：提供受宿主按虚拟机授权的 MCP 服务，支持截图、批量桌面操作、光标去噪屏幕等待、DPAPI 自动解锁、SSH/SFTP 及隔离 CoW 测试运行。",
+        "en-US": "Initial stable release: official host-authorized MCP service for per-VM screenshots, batched desktop controls, cursor-tolerant screen waits, DPAPI unlock, SSH/SFTP, and isolated CoW test runs."
+      }
+    },
+    {
+      "trust": "official",
       "id": "official.lang.zh-tw",
       "kind": "locale",
       "version": "1.0.0",
