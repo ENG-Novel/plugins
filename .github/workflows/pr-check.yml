@@ -60,6 +60,7 @@ jobs:
         id: gate
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REIMS_GO_PLATFORM: windows-x64
         run: |
           extra=""
           if [ -x "./reims-go-cli" ]; then
