@@ -86,6 +86,28 @@
         "en-US": "Initial stable release: full Arabic (ar-SA) localization covering all 1,183 keys.",
         "zh-CN": "首个正式版本：完整阿拉伯语（ar-SA）语言包，覆盖全部 1,183 条词条。"
       }
+    },
+    {
+      "trust": "community",
+      "id": "yfl520.theme.wallpaper-studio",
+      "kind": "theme",
+      "version": "1.1.0",
+      "tags": [
+        "theme",
+        "wallpaper",
+        "video",
+        "glass",
+        "动态壁纸",
+        "交互主题"
+      ],
+      "sha256": "f2af730f8701964e3becbdf826cba112b9b38f76f146b02ca00cf0db82a0000d",
+      "channel": "stable",
+      "repo": "yfl520/reims-theme-wallpaper-studio",
+      "asset": "yfl520.theme.wallpaper-studio-1.1.0.zip",
+      "changelog": {
+        "zh-CN": "首个上架版本：导入本机图片、GIF 与 MP4/WebM 视频壁纸，支持定时轮播、背景遮罩与卡片不透明度实时调节、虚拟机运行时自动暂停视频、清空壁纸库，内置昼夜双景与 6 套配色",
+        "en-US": "First marketplace release: import local images, GIFs, and MP4/WebM videos as wallpapers, with slideshow, live dimming and card opacity controls, automatic video pause while a VM is running, a clear library action, built-in day and night backdrops, and 6 accent schemes"
+      }
     }
   ]
 }
