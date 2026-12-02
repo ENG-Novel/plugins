@@ -46,7 +46,7 @@
     },
     {
       "id": "community.lang.ar-sa",
-      "repo": "ENG-Novel/reims-go-lang-ar-sa",
+      "repo": "ENG-Novel/reims-go-lang-ar-sa-release",
       "kind": "locale",
       "trust": "community",
       "channel": "stable",
