@@ -92,7 +92,7 @@
       "trust": "community",
       "id": "community.lang.ar-sa",
       "kind": "locale",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "tags": [
         "locale",
         "i18n",
@@ -100,13 +100,13 @@
         "arabic",
         "العربية"
       ],
-      "sha256": "3a068974f0d5d39524187ba8458a8b87a0ee4620e3486c5b4a06502035743ae9",
+      "sha256": "8222ea4a4f14b335ccc7c4b72056b89ca3364f5911e412aaa55ffd78c47bb0e7",
       "channel": "stable",
       "repo": "Eng-Novel/reims-go-lang-ar-sa-release",
-      "asset": "community.lang.ar-sa-1.1.2.zip",
+      "asset": "community.lang.ar-sa-1.1.3.zip",
       "changelog": {
-        "en-US": "Arabic localization update with revised terminology and built-in plugin settings; complete translation.",
-        "zh-CN": "阿拉伯语本地化更新，修订术语并翻译内置插件设置；完整翻译。"
+        "en-US": "Arabic localization update: refined terminology, Windows guide and system tray text, and current marketplace plugin overrides.",
+        "zh-CN": "阿拉伯语本地化更新：修订术语、Windows 指南和系统托盘文本，并新增当前市场插件翻译。"
       }
     },
     {
